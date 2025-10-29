@@ -1,1 +1,1 @@
-# Weighted-Uniform-Strings-algo
+# Weighted-Uniform-Strings-algo The function computes all possible “uniform substring” weights (sequences of repeated letters) and stores them in a set. Then, for each query, it checks whether the queried number exists in that set, returning "Yes" or "No".
